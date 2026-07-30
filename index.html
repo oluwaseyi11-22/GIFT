@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend's Day ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- responsive tweaks -->
+    <style>
+        :root{--max-width:1200px}
+        html,body{height:100%}
+        body{margin:0;font-family:inherit;-webkit-font-smoothing:antialiased}
+        .hero-content, .about-container, .wordhunt-container, .gallery, .quality-grid, .timeline, footer { max-width: var(--max-width); margin: 0 auto; padding: 0 1rem; box-sizing: border-box; }
+
+        .gallery-video{width:100%; height:auto; max-height:60vh; object-fit:cover; display:block}
+        .gallery{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start}
+
+        /* ensure wordhunt grid scales */
+        .wordhunt-container{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+        .word-grid{width:100%}
+
+        /* small tweaks */
+        .section-title{font-size:clamp(1.25rem,2.2vw,2rem)}
+        .hero-text{font-size:clamp(0.95rem,1.4vw,1.1rem)}
+        .word-cell{font-size:clamp(0.85rem,1.2vw,1.2rem)}
+
+        @media (max-width:900px){
+            .wordhunt-container{grid-template-columns:1fr}
+            .quality-grid{grid-template-columns:1fr 1fr}
+            .timeline,.gallery{padding:0 0.5rem}
+        }
+        @media (max-width:600px){
+            .quality-grid{grid-template-columns:1fr}
+            .small-title{font-size:1rem}
+            .btn{padding:0.6rem 0.9rem}
+        }
+    </style>
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="progressBar"></div>
+
+<!-- Cursor Glow -->
+<div class="cursor"></div>
+
+<!-- Floating Hearts -->
+<div id="heart-container"></div>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2 class="small-title">Happy Girlfriend's Day</h2>
+
+<h1 id="typewriter"></h1>
+
+<p class="hero-text">
+To the most beautiful girl in my world.
+Thank you for making every day brighter.
+This little gift is just for you. ❤️
+</p>
+
+<a href="#about" class="btn">
+Open 💜
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<h2 class="section-title">
+Things I Love About You
+</h2>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="nife.jpeg" alt="Her">
+
+</div>
+
+<div class="about-text">
+
+<div class="love-card">
+❤️ Your beautiful smile
+</div>
+
+<div class="love-card">
+🌸 Your kind heart
+</div>
+
+<div class="love-card">
+✨ Your pretty eyes
+</div>
+
+<div class="love-card">
+😂 Your laugh
+</div>
+
+
+<div class="love-card">
+🥹 Everything that makes you... you.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= AMAZING ================= -->
+
+<section id="qualities">
+
+<h2 class="section-title">
+Why You're Amazing
+</h2>
+
+<div class="quality-grid">
+
+<div class="quality-card">
+🌙
+<h3>Beautiful</h3>
+<p>You light up every room.</p>
+</div>
+
+<div class="quality-card">
+🎵
+<h3>Funny</h3>
+<p>You always make me smile.</p>
+</div>
+
+<div class="quality-card">
+🌸
+<h3>Caring</h3>
+<p>Your heart is one of a kind.</p>
+</div>
+
+
+
+<div class="quality-card">
+❤️
+<h3>My Favourite Person</h3>
+<p>Always and forever.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TIMELINE ================= -->
+
+<section id="timeline">
+
+<h2 class="section-title">
+Our Story
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item" data-date="Feb 14, 2025">
+<h3>📞 First day we texted</h3>
+<p>The beginning of everything.</p>
+</div>
+
+<div class="timeline-item" data-date="May 20, 2025">
+<h3>💕 the day you said yes </h3>
+<p>Happiest day.</p>
+</div>
+
+<div class="timeline-item" data-date="Jun 10, 2025">
+<h3>😂 First time we met</h3>
+<p>Very chaotic day but i can never forget</p>
+</div>
+
+<div class="timeline-item" data-date="Oct 01, 2025">
+<h3>❤️ First birthdays with each other</h3>
+<p>Made them more special</p>
+</div>
+
+<div class="timeline-item" data-date="Jul 30, 2026">
+<h3>🌍 Today</h3>
+<p>Still choosing you every single day.
+    looking forward to more firsts
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery">
+
+<h2 class="section-title">
+Video Gallery
+</h2>
+
+<div class="gallery">
+
+<video class="gallery-video" poster="nife2.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<video class="gallery-video" poster="nife3.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife10.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<video class="gallery-video" poster="nife4.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife11.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<video class="gallery-video" poster="nife5.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife12.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<video class="gallery-video" poster="nife6.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife13.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<video class="gallery-video" poster="nife7.jpeg" muted loop autoplay playsinline preload="metadata">
+    <source src="nife14.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+</div>
+
+</section>
+
+<!-- Lightbox -->
+
+<div id="lightbox">
+
+<span id="closeLightbox">&times;</span>
+
+<img id="lightboxImg">
+
+</div>
+
+<!-- ================= WORD HUNT GAME ================= -->
+
+<section id="questions">
+
+<h2 class="section-title">
+Word Hunt Game
+</h2>
+
+<p style="text-align: center; margin-bottom: 2rem; font-size: 1.1rem;">Answer the questions below by finding the words in the grid!</p>
+
+<div class="wordhunt-container">
+
+<div class="wordhunt-questions">
+
+<div class="question-item">
+<p><strong>Q1:</strong> Prettiest girl In the WORLD?</p>
+<p class="answer-hint" id="answer1">Answer: NIFEMI</p>
+</div>
+
+<div class="question-item">
+<p><strong>Q2:</strong> my favorite nickname for you?</p>
+<p class="answer-hint" id="answer2">Answer: ANGRYBIRD</p>
+</div>
+
+<div class="question-item">
+<p><strong>Q3:</strong> The name i like but you hate?</p>
+<p class="answer-hint" id="answer3">Answer: RODIAT</p>
+</div>
+
+<div class="question-item">
+<p><strong>Q4:</strong> The app we texted first?</p>
+<p class="answer-hint" id="answer4">Answer: TIKTOK</p>
+</div>
+
+<div class="question-item">
+<p><strong>Q5:</strong> The name i call you the most?</p>
+<p class="answer-hint" id="answer5">Answer: IFE</p>
+</div>
+
+</div>
+
+<div class="wordhunt-grid">
+<div id="wordHuntGrid" class="word-grid"></div>
+<p id="gameStatus" style="text-align: center; margin-top: 1rem; font-weight: bold;"></p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= COUNTER ================= -->
+
+<section id="counter">
+
+<h2 class="section-title">
+We've Been Together
+</h2>
+
+<div id="daysTogether">
+Loading...
+</div>
+
+</section>
+
+<!-- ================= SPOTIFY ================= -->
+
+<section id="spotify">
+
+<h2 class="section-title">
+Our Playlist
+</h2>
+
+<p>
+Every song reminds me of you.
+</p>
+
+<iframe style="border-radius:20px"
+src="https://open.spotify.com/playlist/1mYhJWMUhNDTlo09uFCa2C?si=3qhWNZ8HRFuKrL1Ec338MQ&utm_source=copy-link&pi=y_yvOoNWRBOT9"
+width="100%"
+height="352"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+<!-- Direct Spotify link -->
+<p style="text-align:center; margin-top:1rem;">
+  <a class="btn" href="https://open.spotify.com/playlist/1mYhJWMUhNDTlo09uFCa2C" target="_blank" rel="noopener">
+    Open in Spotify 🎧
+  </a>
+</p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+Made with ❤️ by Seyi
+</p>
+
+<p>
+Happy Girlfriend's Day 💜
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
